@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "UTILITY.Market.Core/1.0.0": {
+        "runtime": {
+          "UTILITY.Market.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "UTILITY.Market.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+C:\BASE DE DATOS\UTILITY.Market\src\Core\bin\Debug\net10.0\UTILITY.Market.Core.deps.json
+C:\BASE DE DATOS\UTILITY.Market\src\Core\bin\Debug\net10.0\UTILITY.Market.Core.dll
+C:\BASE DE DATOS\UTILITY.Market\src\Core\bin\Debug\net10.0\UTILITY.Market.Core.pdb
+C:\BASE DE DATOS\UTILITY.Market\src\Core\obj\Debug\net10.0\UTILITY.Market.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\BASE DE DATOS\UTILITY.Market\src\Core\obj\Debug\net10.0\UTILITY.Market.Core.AssemblyInfoInputs.cache
+C:\BASE DE DATOS\UTILITY.Market\src\Core\obj\Debug\net10.0\UTILITY.Market.Core.AssemblyInfo.cs
+C:\BASE DE DATOS\UTILITY.Market\src\Core\obj\Debug\net10.0\UTILITY.Market.Core.csproj.CoreCompileInputs.cache
+C:\BASE DE DATOS\UTILITY.Market\src\Core\obj\Debug\net10.0\UTILITY.Market.Core.dll
+C:\BASE DE DATOS\UTILITY.Market\src\Core\obj\Debug\net10.0\refint\UTILITY.Market.Core.dll
+C:\BASE DE DATOS\UTILITY.Market\src\Core\obj\Debug\net10.0\UTILITY.Market.Core.pdb
+C:\BASE DE DATOS\UTILITY.Market\src\Core\obj\Debug\net10.0\ref\UTILITY.Market.Core.dll
